@@ -1,0 +1,6 @@
+advent of code
+==============
+
+This repository contains my solutions for https://adventofcode.com/
+
+structure: branch per year, latest year as default.
