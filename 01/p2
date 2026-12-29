@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+data="./01/data/p2.txt"
+res="1"
+
+while read line; do
+    ((res*=line))
+done < <(cat "$data" | sort | uniq -c | sort -nr | tail -n 3 | awk -F' ' '{print $2}')
+
+echo $res
